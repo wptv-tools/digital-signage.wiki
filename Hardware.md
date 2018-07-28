@@ -35,7 +35,17 @@ Die Hardware ist komplett in einem kleinen Alu-Koffer verbaut und verkabelt, so 
 * 1x DeLock 65666 Adapter HDMI A female > C male + D male 4K metal housing
 
 # Koffer
+
+* 1x [Aluminium Koffer für 40 CDs PRM1010740](https://www.amazon.de/dp/B0090E0UY8/)
+
 # Montagerahmen
+
+* 1x MDF Platte x*y mm
+* 1x MDF Platte x*y mm
+* Schrauben
+* Kabelbinder
+* Kabelschellen
+
 # Sonstiges
 
 * 1x [4er Steckdosenleiste mit 3m Kabel](https://www.amazon.de/dp/B013SYHMEG/)
