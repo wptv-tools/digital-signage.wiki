@@ -16,23 +16,23 @@ Die Hardware ist komplett in einem kleinen Alu-Koffer verbaut und verkabelt, so 
 
 # HDMI Switch
 
-* 1x Ligawo ® 6518605 HDMI Switch 5x1 - 3D 1080p automatisch + Fernbedienung
+* 1x [Ligawo ® 6518605 HDMI Switch 5x1 - 3D 1080p automatisch + Fernbedienung](https://www.amazon.de/dp/B003VQJ8B2/)
 
 # Kabel
 
-* 2x Ligawo ® 6540100 High Speed HDMI Kabel mit Ethernet 0,5m - 4K*2K 3D 
-* 1x Ligawo ® 6541103 High Speed HDMI Kabel mit Ethernet 3m - 4K*2K Nylonmantel 
-* 1x Ligawo ® 6540122 High Speed HDMI Kabel mit Ethernet 2m weiß 4K*2K 3D 
+* 2x [Ligawo ® 6540100 High Speed HDMI Kabel mit Ethernet 0,5m - 4K*2K 3D](https://www.amazon.de/dp/B00I8M7YV0/)
+* 1x [Ligawo ® 6541103 High Speed HDMI Kabel mit Ethernet 3m - 4K*2K Nylonmantel](https://www.amazon.de/dp/B00IG7OF82/)
+* 1x [Ligawo ® 6540122 High Speed HDMI Kabel mit Ethernet 2m weiß 4K*2K 3D](https://www.amazon.de/dp/B00JLCEW16/)
 * 1x Ligawo Displayport HDMI Kabel 2m - Audio Video Kabel 
 * 1x Ligawo Mini Displayport zu HDMI Kabel 2m - MDP zu HDMI 
-* 1x VGA Kabel 2m
+* 1x [DeLock Kabel Monitor 2,0m SVGA St/St](https://www.amazon.de/dp/B003IMC3AW/)
 
 # Adapter
 
-* 1x Ligawo ® 6543410 HDMI Buchse + HDMI Buchse Adapter Kupplung 
-* 1x Ligawo ® 6518992 HDMI zu VGA Kabel Adapter Konverter 1:1 + Audio 
+* 1x [Ligawo ® 6543410 HDMI Buchse + HDMI Buchse Adapter Kupplung](https://www.amazon.de/dp/B00OOTUEWC/)
+* 1x [Ligawo ® 6518992 HDMI zu VGA Kabel Adapter Konverter 1:1 + Audio](https://www.amazon.de/dp/B00ZMV7RL2/)
 * 1x [Ligawo ® 6518803 VGA zu HDMI Konverter 1:1 passiv/ aktiv + 3,5mm Audio](https://www.amazon.de/dp/B004H6AUSA/)
-* 1x DeLock 65666 Adapter HDMI A female > C male + D male 4K metal housing
+* 1x [DeLock 65666 Adapter HDMI A female > C male + D male 4K metal housing](https://www.amazon.de/dp/B01C6WUMPW/)
 
 # Koffer
 
