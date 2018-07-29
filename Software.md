@@ -6,7 +6,7 @@ Alles über die Software...
 * microSD Karte in Raspberry Pi einsetzen und booten
 
 # Konfiguration
-* Anmelden mit User "pi" und Passwort "raspberry" (Achtung US Keyboard Layout)
+* Anmelden mit User "**pi**" und Passwort "**raspberry**" (Achtung US Keyboard Layout)
 
 ## Terminal
 ### Keyboard Layout konfigurieren
@@ -25,6 +25,18 @@ Alles über die Software...
 ### Änderungen anwenden
 * To apply these new settings to your command prompt without rebooting you can run the following command :
 <br />`sudo /etc/init.d/console-setup restart`
+
+## Hostname ändern
+
+### Hostname Datei ändern
+* `sudo nano /etc/hostname`
+<br />_raspberrypi_ durch **wordcamptv-ds1** ersetzen
+<br />Press CTRL-X, then Y then ENTER to save the changes.
+
+### Hosts Datei ändern
+* `sudo nano /etc/hosts`
+<br />_raspberrypi_ durch **wordcamptv-ds1** ersetzen
+<br />Press CTRL-X, then Y then ENTER to save the changes.
 
 ## Benutzer
 ### pi Passwort ändern
@@ -50,7 +62,7 @@ Alles über die Software...
 * Da pictures später Zugriff auf den Videoausgang haben soll (/dev/fb0), muss er der Gruppe video hinzugefügt werden:
 <br /> `sudo adduser pictures video`
 
-### [WLAN konfigurieren](https://www.raspberrypi.org/documentation/configuration/wireless/)
+## [WLAN konfigurieren](https://www.raspberrypi.org/documentation/configuration/wireless/)
 * `sudo nano /etc/wpa_supplicant/wpa_supplicant.conf`
 <br />Am Ende der Datei folgenden Zeilen einfügen:
 <br />`network={`
@@ -62,4 +74,8 @@ Alles über die Software...
 <br />`wpa_cli -i wlan0 reconfigure`
 <br />`reboot`
 
-### 
+## Linux framebuffer imageviewer installieren
+* `sudo apt-get update`
+* `sudo apt-get install fbi`
+
+
