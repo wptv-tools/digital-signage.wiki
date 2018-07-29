@@ -74,8 +74,11 @@ Alles über die Software...
 <br />`wpa_cli -i wlan0 reconfigure`
 <br />`reboot`
 
-## Linux framebuffer imageviewer installieren
-* `sudo apt-get update`
-* `sudo apt-get install fbi`
+## [System updaten](https://www.raspberrypi.org/documentation/raspbian/updating.md)
+* `sudo apt-get -y update`
+* `sudo apt-get -y dist-upgrade`
 
+## Linux [framebuffer imageviewer](https://www.raspberrypi-spy.co.uk/2017/02/how-to-display-images-on-raspbian-command-line-with-fbi/) installieren
+* `sudo apt-get -y update`
+* `sudo apt-get -y install fbi`
 
